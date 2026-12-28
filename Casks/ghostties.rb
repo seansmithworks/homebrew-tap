@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "ghostties" do
-  version "0.6.1"
-  sha256 "e0a214c799186e78ccc3dd206ffe508784239956c625fd9d370b2a5d9993f65a"
+  version "0.6.2"
+  sha256 "dab78156c61f4bc662a0797616d0ffeb2eeddaa585f5e1eb5d797d72e3d05963"
 
   # Releases before 0.6.1 are GitHub prereleases (-beta tags); 0.6.1 and later
   # are plain 0.x.y releases. See dist/ghostties/homebrew/README.md.
